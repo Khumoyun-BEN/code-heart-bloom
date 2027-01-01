@@ -7,6 +7,7 @@
   "description": "A beating 3D heart built from its own source code",
   "scripts": {
     "dev": "vite --open",
+    "build": "vite build --base=./",
     "heart": "node scripts/build-heart.js",
     "audio": "node scripts/make-audio.js",
     "render": "node scripts/render.js"
