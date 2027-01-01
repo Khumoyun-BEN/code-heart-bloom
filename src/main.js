@@ -2,7 +2,8 @@ import { createScene } from './scene.js';
 import { DURATION } from './timeline.js';
 const canvas = document.querySelector('canvas'), button = document.querySelector('button'), sound = document.querySelector('audio');
 const exporting = new URLSearchParams(location.search).has('export');
-const draw = await createScene(canvas, exporting ? 0 : 4);
+const phone = matchMedia('(pointer: coarse)').matches;     // phones skip edge smoothing to stay fast
+const draw = await createScene(canvas, exporting || phone ? 0 : 4);
 window.drawFrame = draw;                                   // used by scripts/render.js
 if (exporting) { button.remove(); document.body.dataset.ready = '1'; }
 else {

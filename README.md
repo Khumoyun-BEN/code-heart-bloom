@@ -4,6 +4,8 @@ A beating 3D heart covered in flowers, built from its own source code. A 27-seco
 
 The heart is made of 159,000 letters taken from the real code of this project. At the end, tiny digits form a portrait.
 
+**Live:** [khumoyun-ben.github.io/code-heart-bloom](https://khumoyun-ben.github.io/code-heart-bloom/) (drawn live in your browser, press ▶)
+
 **Video:** [output/code-heart-bloom.mp4](output/code-heart-bloom.mp4)
 
 ## Getting started
@@ -29,6 +31,7 @@ The browser opens. Press ▶ to play.
 | `scripts/build-heart.js` | Builds the heart and the flowers from formulas |
 | `public/portrait.jpg` | The photo used for the portrait |
 | `scripts/make-audio.js` | Makes the sound with maths |
+| `.github/workflows/pages.yml` | Publishes the website after every push to `main` |
 | `scripts/render.js` | Saves the MP4 video (needs Google Chrome and ffmpeg) |
 
 ## Commands
@@ -37,6 +40,7 @@ The browser opens. Press ▶ to play.
 npm run heart    # build the heart again
 npm run audio    # make the sound again
 npm run render   # save the video again
+npm run build    # build the website into dist/
 ```
 
 Delete the `output/frames` folder before a new render, otherwise the old frames are used.
