@@ -1,0 +1,21 @@
+{
+  "name": "code-heart-bloom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "description": "A beating 3D heart built from its own source code",
+  "scripts": {
+    "dev": "vite --open",
+    "heart": "node scripts/build-heart.js",
+    "audio": "node scripts/make-audio.js",
+    "render": "node scripts/render.js"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}
